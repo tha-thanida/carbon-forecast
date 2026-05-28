@@ -1,0 +1,27 @@
+Abstract
+
+Forecasting Carbon Dioxide Emissions from the Transportation Sector in the United States
+การพยากรณ์การปล่อยก๊าซคาร์บอนไดออกไซด์จากภาคขนส่งของประเทศสหรัฐอเมริกา
+
+This project aims to develop machine learning models and analyze key
+factors for forecasting CO2 emissions in the transportation sector of the United States
+from January to November 2025. This study utilized secondary data from relevant U.S.
+agencies from 2000 to 2024. Three models were selected: Linear Regression, Ridge
+Regression, and Random Forest. The independent variables included petroleum
+consumption, gasoline prices, freight transportation index, and unemployment rate.
+The performance evaluation for forecasting the 2025 data revealed that the
+Random Forest model achieved the highest efficiency. It yielded a coefficient of
+determination (R2) of 0.9734, a Mean Absolute Error (MAE) of 0.8656, a Mean Squared
+Error (MSE) of 1.4777, and a Root Mean Squared Error (RMSE) of 1.2156. This is due
+to the Random Forest model's ability to accurately capture data fluctuations and non-
+linear patterns. Meanwhile, the linear models performed second best, both having an R2
+of 0.9692 and an MAE of 1.0071. However, the Ridge Regression model (MSE = 1.7130,
+RMSE = 1.3088) was slightly more accurate than the Linear Regression model (MSE =
+1.7132, RMSE = 1.3089). Furthermore, the feature importance analysis of the Random
+Forest model indicated that petroleum consumption is the primary factor influencing CO2
+emissions, accounting for up to 97.63%. Other factors, including the unemployment rate,
+freight transportation index, and gasoline prices, merely served as supplementary
+variables.
+
+Keywords: CO2 emissions forecasting United States transportation sector,
+Decision Tree, Random Forest, Ridge Regression
